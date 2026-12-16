@@ -56,9 +56,14 @@ export default defineConfig({
     ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon-180.png' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'MySuite' }],
-    ['meta', { property: 'og:image', content: 'https://mysuite.tech/og-image.png' }],
+    // Logo sits inside the centre square, because LinkedIn comments and some chat
+    // apps crop the sides. Source: img/assets/04_social/social-card.html
+    ['meta', { property: 'og:image', content: 'https://mysuite.tech/social-card.png' }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
+    ['meta', { property: 'og:image:alt', content: 'MySuite: a senior NetSuite advisor on your side of the table' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:image', content: 'https://mysuite.tech/og-image.png' }],
+    ['meta', { name: 'twitter:image', content: 'https://mysuite.tech/social-card.png' }],
     ['script', {}, "if (location.pathname.startsWith('/tools/netsuite-csv-error-translator/')) window['ga-disable-G-R3FVBP7K9S'] = true;"],
     ['script', { src: 'https://analytics.ahrefs.com/analytics.js', 'data-key': 'JB7/uRXKgpaYMdBoftGA9Q', async: '' }],
     ['script', { async: '', src: 'https://www.googletagmanager.com/gtag/js?id=G-R3FVBP7K9S' }],
