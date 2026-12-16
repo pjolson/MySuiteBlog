@@ -30,9 +30,9 @@ const posts = [
     tags: ['Implementation', 'Advisory']
   },
   {
-    title: 'QuickBooks to NetSuite Migration: What It Takes',
-    url: '/blog/quickbooks-to-netsuite-migration',
-    tags: ['Implementation', 'Advisory']
+    title: 'Why Is NetSuite Recognizing Revenue Like This?',
+    url: '/blog/netsuite-arm-revenue-recognition',
+    tags: ['Revenue', 'Advisory']
   },
   {
     title: 'NetSuite AI Units: What Finance Needs to Know',
